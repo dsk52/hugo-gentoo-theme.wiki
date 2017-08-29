@@ -16,5 +16,5 @@ This theme has a motif of Gentoo penguin.
 
 ## guide
 
-if you create PR
+When you create PR.  
 Read to [Contribute](https://github.com/d-kusk/hugo-gentoo-theme/wiki/Contribute)
