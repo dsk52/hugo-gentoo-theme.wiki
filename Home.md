@@ -1,1 +1,20 @@
 Welcome to the hugo-gentoo-theme wiki!
+
+This theme has a motif of Gentoo penguin.
+
+
+## Features
+
+- gulp
+- webpack
+    - babel
+- Sass
+    - [bulma.io](http://bulma.io/) - CSS Framework
+- ES2015
+
+- Travis CI
+
+## guide
+
+if you create PR
+Read to [Contribute](https://github.com/d-kusk/hugo-gentoo-theme/wiki/Contribute)
