@@ -2,7 +2,6 @@ Welcome to the hugo-gentoo-theme wiki!
 
 This theme has a motif of Gentoo penguin.
 
-
 ## Features
 
 - gulp
@@ -12,7 +11,9 @@ This theme has a motif of Gentoo penguin.
     - [bulma.io](http://bulma.io/) - CSS Framework
 - ES2015
 
-- Travis CI
+---
+
+- Travis CI　- Create distribution file.
 
 ## guide
 
