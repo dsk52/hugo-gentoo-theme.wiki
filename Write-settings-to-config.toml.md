@@ -2,6 +2,7 @@ Write it in ``config.toml`` in the root directory of the Hugo site.
 
 ```
 baseurl = "Your Site URL"
+languageCode = "ja"
 title = "Your Site Name"
 copyright = "(c) 2017 Your Site Name"
 canonifyurls = true
