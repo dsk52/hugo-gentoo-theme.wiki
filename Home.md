@@ -6,6 +6,13 @@ This theme has a motif of Gentoo penguin.
 
 ## Features
 
+- Responsive Design
+- Support for Tags
+- Support for some json-ld
+- Analysis with Google Analytics
+
+## Use some tool
+
 - gulp
 - webpack
     - babel
