@@ -8,7 +8,7 @@ This theme has a motif of Gentoo penguin.
 
 - Responsive Design
 - Support for Tags
-- Support for some json-ld
+- Support for some JSON-LD
 - Analysis with Google Analytics
 
 ## Use some tool
